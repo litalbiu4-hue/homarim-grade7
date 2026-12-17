@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>תכונות חומרים למבחן</title>
+<meta name="claude:search" content="Hebrew study site for a 7th grade science test on properties of matter: mass, volume, weight, unit conversions and states of matter. Students heat a jar of particles along a heating curve, practise conversions, sort items, answer multiple-choice and open questions per topic, flip flashcards and take a 20-question multiple-choice exam with explained answers. Bright ultramarine and coral look. Also known as a study guide, quiz or revision page.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Secular+One&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1130);--ink:light-dark(#12163d,#eef0ff);--soft:light-dark(#50557c,#b3b8dd);--line:light-dark(#cdd1ea,#363d73);--blue:#2a3bd0;--link:light-dark(#2a3bd0,#a9b4ff);--hot:#ff6a3d;--aqua:light-dark(#bfeaf4,#0c3f50);--peach:light-dark(#ffdccf,#4a2231);--card:light-dark(#fff,#1a2050);--ok:light-dark(#00695c,#6fe0cd);--bad:light-dark(#b3261e,#ffa79c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Assistant,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Secular One",Assistant,Arial,sans-serif;font-weight:400;line-height:1.12;margin:0 0 .5em;text-wrap:balance}
+h2{font-size:clamp(30px,4.5vw,44px)}h3{font-size:22px}p{margin:0 0 1em;max-width:66ch}
+.band{padding:clamp(36px,5vw,68px) max(5vw,18px)}.in{max-width:1180px;margin:auto}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 48px}
+.blue{background:var(--blue);color:#fff}.aqua{background:var(--aqua)}.peach{background:var(--peach)}
+button{font:600 16px/1.3 Assistant,Arial,sans-serif;min-height:46px;padding:8px 18px;border-radius:10px;border:2px solid currentColor;background:none;color:inherit;cursor:pointer}
+button[aria-pressed=true],.go{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.blue button[aria-pressed=true],.blue .go{background:#fff;color:#1c2aa0;border-color:#fff}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+input[type=text]{font:600 18px Assistant,Arial,sans-serif;width:9em;min-height:46px;padding:6px 12px;border:2px solid var(--soft);border-radius:10px;background:var(--card);color:var(--ink);direction:ltr;text-align:center}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.ok{color:var(--ok)}.bad{color:var(--bad)}[role=status]{min-height:1.6em}
+ul{margin:0 0 1em;padding-inline-start:1.2em}li{margin-bottom:.35em}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:12px}.stack td,.stack th{border:0!important;padding:3px 0!important}.stack td::before{content:attr(data-l) ": ";font-weight:700}}
+.pr{margin-top:32px}.pr summary{cursor:pointer;font:700 18px/1.4 Assistant,Arial,sans-serif;padding:14px 20px;border-radius:12px;background:var(--ink);color:var(--bg)}.blue .pr summary{background:#fff;color:#1c2aa0}.pr .two{margin-top:22px}.qq{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}.blue .qq button{color:var(--ink)}.qq h4{font:700 18px/1.45 Assistant,Arial,sans-serif;margin:0 0 8px}.qq ul{margin:4px 0 0}
+textarea{display:block;width:100%;font:17px/1.5 Assistant,Arial,sans-serif;padding:10px 12px;margin-bottom:10px;border:2px solid var(--soft);border-radius:10px;background:var(--card);color:var(--ink);resize:vertical}
+</style></head><body>
+
+<style>
+#top{padding-block:clamp(24px,3.5vw,48px)}
+#top .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px 52px;align-items:center}
+h1{font-size:clamp(34px,5vw,52px)}#top p{font-size:18px}
+#jar{width:100%;height:clamp(250px,40vw,430px);display:block}
+#curve{width:100%;height:170px;display:block;direction:ltr}
+#heat{width:100%;margin:0;height:44px;direction:ltr;appearance:none;background:none;cursor:pointer}
+#heat::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(90deg,#9fe3f5,#ff6a3d)}
+#heat::-moz-range-track{height:8px;border-radius:4px;background:linear-gradient(90deg,#9fe3f5,#ff6a3d)}
+#heat::-webkit-slider-thumb{appearance:none;width:28px;height:28px;margin-top:-10px;border-radius:50%;background:#fff;border:6px solid var(--hot)}
+#heat::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:#fff;border:6px solid var(--hot)}
+#read{font:400 24px/1.25 "Secular One",Arial,sans-serif;margin:0}#say{min-height:3.2em;margin:4px 0 8px}
+@media(max-width:620px){#top .in{grid-template-columns:minmax(0,1fr);gap:12px}#jar{height:240px}}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);overflow-x:auto;display:flex;gap:4px;padding:0 max(4vw,12px)}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;padding:14px 12px}nav a:hover{text-decoration:underline}
+</style>
+<header id="top" class="band blue"><div class="in">
+<div><h1>תכונות חומרים: חוזרים למבחן</h1>
+<p>חממו את הכלי וראו מה קורה לחלקיקים כשקרח הופך למים ואז לאדים.</p>
+<p id="read" role="status"></p><p id="say"></p>
+<svg id="curve" role="img" aria-label="גרף חימום מים: הטמפרטורה עולה, נשארת קבועה ב-0 מעלות בזמן ההיתוך, עולה שוב, ונשארת קבועה ב-100 מעלות בזמן הרתיחה"></svg>
+<input id="heat" type="range" min="0" max="100" step="0.5" value="22" aria-label="כמות החום שהוספנו למים">
+<div class="row"><button id="up">חימום</button><button id="down">קירור</button><button id="stop">עצירה</button></div></div>
+<canvas id="jar" role="img" aria-label="הדמיית חלקיקים בכלי סגור"></canvas>
+</div></header>
+<nav aria-label="נושאים"><a href="#basics">מושגים</a><a href="#mass">מסה</a><a href="#weight">משקל</a><a href="#volume">נפח</a><a href="#units">המרות</a><a href="#states">מצבי צבירה</a><a href="#changes">מעברים</a><a href="#sort">מיון</a><a href="#cards">כרטיסיות</a><a href="#exam">מבחן</a></nav>
+
+<style>#basics dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px 36px;margin:0 0 28px}#basics dt{font:400 28px/1.2 "Secular One",Arial,sans-serif;color:var(--link)}dd{margin:0}</style>
+<section id="basics" class="band"><div class="in"><h2>כל גוף עשוי מחומר, ויש לו מסה ונפח</h2>
+<dl><div><dt>גוף</dt><dd>כל דבר, חי או דומם, שעשוי מחומרים. גוף נמצא במצב צבירה אחד או יותר.</dd></div>
+<div><dt>מסה</dt><dd>כמות החומר שיש בגוף.</dd></div>
+<div><dt>נפח</dt><dd>המקום שהגוף תופס במרחב. מסומן באות <span class="ltr">V</span>.</dd></div>
+<div><dt>משקל</dt><dd>הכוח שבו כדור הארץ (או גוף אחר, כמו הירח) מושך את הגוף אליו.</dd></div></dl>
+<p><b>כדורסל ובלון באותו גודל:</b> הנפח שלהם שווה, אבל אם הכדורסל ייפול על הרגל זה יכאב יותר. ההבדל ביניהם הוא המסה: בכדורסל יש יותר חומר.</p><p><b>גם האוויר הוא חומר:</b> הוא תופס מקום, למשל בבלון, ויש לו מסה. לעומת זאת, אור וצל אינם חומר, כי אין להם מסה והם לא תופסים מקום.</p></div></section>
+
+<style>.bar{display:flex;direction:rtl;margin:6px 0 14px;font-weight:700;color:#12163d}.bar span{padding:14px 10px;text-align:center}</style>
+<section id="mass" class="band peach"><div class="in"><h2>מסה: כמה חומר יש</h2><div class="two">
+<div><h3>איך מודדים</h3><p>במאזני כפות בעזרת אבני מסה, או במאזניים דיגיטליים. יחידות המידה הן גרם וקילוגרם, ויש גם מיליגרם וטון.</p>
+<p>במאזני כפות מניחים את הגוף בכף אחת ומוסיפים אבני מסה לכף השנייה. כשהכפות מאוזנות, סכום אבני המסה שווה למסת הגוף.</p><h3>חוק שימור המסה</h3><p>אם לא מוסיפים חומר ולא גורעים ממנו, המסה נשמרת. לכן המסה לא משתנה כאשר:</p>
+<ul><li>משנים את הצורה, למשל מועכים כדור פלסטלינה.</li><li>מחלקים גוף לחלקים ומודדים את כולם יחד.</li><li>מעבירים נוזל מכלי לכלי בלי לשפוך.</li><li>החומר משנה מצב צבירה: 100 גרם קרח הופכים ל-100 גרם מים.</li></ul></div>
+<div><h3>מסה של נוזל או גז</h3><p>נוזל וגז מודדים בתוך מכל, ואחר כך מפחיתים את מסת המכל:</p>
+<div class="bar"><span style="width:100%;background:#ff9d7d">ברוטו: המכל עם החומר, 650 גרם</span></div>
+<div class="bar"><span style="width:31%;background:#fff">טרה: המכל הריק, 200</span><span style="width:69%;background:#9fe3f5">נטו: החומר לבדו, 450 גרם</span></div>
+<p><b>ברוטו פחות טרה שווה נטו.</b> בדוגמה: <span class="ltr">650 − 200 = 450</span> גרם.</p></div>
+</div></div></section>
+
+<style>#weight .m{margin:16px 0}#weight .t{height:30px;background:light-dark(#e4e6f5,#262d63);border-radius:6px;overflow:hidden}#weight .t i{display:block;height:100%;background:var(--blue);transition:width .4s}#weight .t i.w{background:var(--hot)}table{border-collapse:collapse;width:100%}th,td{text-align:start;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}tbody th{font-weight:700}</style>
+<section id="weight" class="band"><div class="in"><h2>המסה נשארת, המשקל משתנה</h2><div class="two">
+<div><p>בחרו איפה נמצאת אסטרונאוטית שהמסה שלה 50 ק״ג:</p><div class="row" id="planets"></div>
+<div class="m"><b>מסה: 50 ק״ג</b><div class="t"><i style="width:50%"></i></div></div>
+<div class="m"><b id="wt" role="status"></b><div class="t"><i class="w" id="wb"></i></div></div>
+<p>על כדור הארץ, מסה של 1 ק״ג שוקלת בערך 10 ניוטון. לכן תיק של 4 ק״ג שוקל בערך <span class="ltr">4 × 10 = 40</span> ניוטון.</p><p><b>למה מתבלבלים?</b> ביומיום אומרים "אני שוקל 50 קילו", אבל קילוגרם מודד מסה. המשקל הוא הכוח, והוא נמדד בניוטון.</p></div>
+<table class="stack"><thead><tr><th></th><th>מסה</th><th>משקל</th></tr></thead><tbody>
+<tr><th>מה זה</th><td data-l="מסה">כמות החומר בגוף</td><td data-l="משקל">כוח המשיכה שפועל על הגוף</td></tr>
+<tr><th>יחידות</th><td data-l="מסה">גרם, קילוגרם</td><td data-l="משקל">ניוטון <span class="ltr">(N)</span></td></tr>
+<tr><th>כלי מדידה</th><td data-l="מסה">מאזניים</td><td data-l="משקל">מד כוח (דינמומטר)</td></tr>
+<tr><th>תלוי במקום?</th><td data-l="מסה">לא, זהה בכל מקום</td><td data-l="משקל">כן, על הירח הוא קטן בערך פי 6</td></tr>
+</tbody></table></div></div></section>
+
+<style>#volume .lab{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:center}#cyl{width:150px;height:330px;direction:ltr}</style>
+<section id="volume" class="band aqua"><div class="in"><h2>נפח: כמה מקום הגוף תופס</h2><div class="two">
+<div><h3>בוחרים דרך מדידה לפי הגוף</h3>
+<p><b>נוזל:</b> משורה, כוס מדידה, מזרק, ארלנמייר או כוס כימית. קוראים כשהעיניים בגובה פני הנוזל.</p>
+<p><b>תיבה:</b> מודדים בסרגל ומכפילים אורך ברוחב ובגובה. תיבה של 5, 4 ו-3 ס״מ: <span class="ltr">5 × 4 × 3 = 60</span> סמ״ק.</p>
+<p><b>מוצק בלי צורה מסודרת:</b> מכניסים אותו למשורה עם מים ובודקים בכמה עלו המים. הגוף צריך להיות שקוע כולו.</p>
+<p><b>יחידות:</b> סמ״ק, מ״ל, ליטר ומ״ק. סמ״ק אחד שווה בדיוק למ״ל אחד.</p></div>
+<div><h3>נסו: מה נפח הגוף?</h3><div class="lab"><svg id="cyl" viewBox="0 0 150 330" role="img" aria-label="משורה עם מים"></svg>
+<div><div class="row" id="objs"></div><p id="vcalc" role="status" style="margin-top:14px"></p></div></div>
+<p><b>נפח הגוף = נפח המים עם הגוף, פחות נפח המים בלי הגוף.</b></p></div>
+</div></div></section>
+
+<style>.lad{display:flex;direction:ltr;align-items:center;gap:8px;margin:0 0 8px;font-weight:700;flex-wrap:wrap}.lad span{background:var(--blue);color:#fff;border-radius:8px;padding:9px 12px;direction:rtl}.lad i{font-style:normal;color:var(--soft)}#conv{font:400 clamp(24px,3.4vw,32px)/1.3 "Secular One",Arial,sans-serif;margin-bottom:14px}</style>
+<section id="units" class="band"><div class="in"><h2>המרות: כל צעד הוא פי 1,000</h2><div class="two">
+<div><h3>מסה</h3><div class="lad"><span>טון</span><i>1,000</i><span>ק״ג</span><i>1,000</i><span>גרם</span><i>1,000</i><span>מ״ג</span></div>
+<h3 style="margin-top:22px">נפח</h3><div class="lad"><span>מ״ק</span><i>1,000</i><span>ליטר</span><i>1,000</i><span>מ״ל = סמ״ק</span></div>
+<p style="margin-top:20px"><b>מיחידה גדולה לקטנה: מכפילים ב-1,000.</b><br>2 ק״ג הם <span class="ltr">2 × 1,000 = 2,000</span> גרם.</p>
+<p><b>מיחידה קטנה לגדולה: מחלקים ב-1,000.</b><br>750 מ״ל הם <span class="ltr">750 ÷ 1,000 = 0.75</span> ליטר.</p><p><b>שני צעדים:</b> מטון לגרם עוברים דרך ק״ג ומכפילים פעמיים. 3 טון הם 3,000 ק״ג, שהם 3,000,000 גרם.</p><p><b>בדיקה מהירה:</b> ביחידה קטנה יותר המספר תמיד גדול יותר. אם יצא הפוך, החלפתם בין כפל לחילוק.</p></div>
+<div><h3>תרגול</h3><div id="conv"></div><form id="cf" class="row"><input id="cin" type="text" inputmode="decimal" autocomplete="off" aria-label="התשובה שלך"><b id="cu"></b><button class="go">בדיקה</button><button type="button" id="cnext">תרגיל חדש</button></form>
+<p id="cmsg" role="status" style="margin-top:14px"></p><p id="cscore"></p></div>
+</div></div></section>
+
+<section id="states" class="band peach"><div class="in"><h2>סידור החלקיקים מסביר את התכונות</h2>
+<p>כל החומרים בנויים מחלקיקים זעירים. ביניהם יש ריק, הם נעים כל הזמן, ופועלים ביניהם כוחות משיכה.</p>
+<table class="stack"><thead><tr><th></th><th>מוצק</th><th>נוזל</th><th>גז</th></tr></thead><tbody id="st"></tbody></table>
+<p style="margin-top:22px"><b>למה מוצק קשה ושומר על צורתו?</b> החלקיקים קרובים מאוד, וכוחות המשיכה ביניהם חזקים מאוד. לכן הם לא עוברים ממקום למקום.</p><p><b>למה נוזל זורם?</b> החלקיקים מחליקים זה על זה ומחליפים מקומות, אבל נשארים קרובים. לכן הצורה משתנה והנפח לא.</p><p><b>למה אפשר לדחוס גז?</b> המרווחים בין החלקיקים גדולים, ואפשר לקרב ביניהם.</p>
+<p><b>מעבירים מכלי לכלי:</b> המוצק לא משתנה. הנוזל מקבל את צורת הכלי, אבל הנפח שלו נשאר. הגז מתפשט וממלא את כל הכלי, ולכן משתנים גם הצורה וגם הנפח.</p>
+<p><b>פלסמה</b> היא מצב צבירה רביעי, שנוצר כשמחממים גז לטמפרטורה גבוהה מאוד. היא נמצאת למשל בשמש ובברקים. סדר המצבים בחימום: מוצק, נוזל, גז, פלסמה. בקירור הסדר הפוך.</p>
+<p><b>לחץ אוויר</b> הוא הכוח שמפעיל האוויר על פני שטח כלשהו. הוא נגרם ממשקל עמוד האוויר שמעל אותו שטח.</p></div></section>
+
+<style>#tri{width:100%;max-width:640px;display:block;direction:ltr}#tri text{font:700 17px Assistant,Arial,sans-serif;fill:#fff;text-anchor:middle}#tri .n{font:400 25px "Secular One",Arial,sans-serif;fill:#12163d}@media(max-width:600px){#tri text{font-size:24px}#tri .n{font-size:30px}.lad{gap:5px!important}.lad span{padding:8px 7px!important;font-size:15px}.lad i{font-size:13px}}</style>
+<section id="changes" class="band blue"><div class="in"><h2>שינוי מצב צבירה הוא שינוי פיזיקלי</h2><div class="two">
+<svg id="tri" viewBox="0 0 640 350" role="img" aria-label="מוצק לנוזל: היתוך. נוזל לגז: אידוי או רתיחה. גז לנוזל: עיבוי. נוזל למוצק: קיפאון. מוצק לגז: המראה. גז למוצק: ריבוץ."></svg>
+<div><p><b>הפעולה</b> היא מה שאנחנו עושים: חימום, הרתחה, קירור, הקפאה.</p><p><b>התהליך</b> הוא מה שקורה לחומר: היתוך, אידוי, עיבוי, קיפאון (נקרא גם התמצקות).</p>
+<p>לדוגמה: שמנו מים במקפיא. הפעולה היא הקפאה, והתהליך הוא קיפאון.</p>
+<h3>ששת התהליכים</h3><ul><li><b>היתוך:</b> ממוצק לנוזל. קרח שהופך למים.</li><li><b>קיפאון:</b> מנוזל למוצק. מים במקפיא.</li><li><b>אידוי או רתיחה:</b> מנוזל לגז. כביסה מתייבשת, מים רותחים בקומקום.</li><li><b>עיבוי:</b> מגז לנוזל. טיפות על כוס קרה.</li><li><b>המראה:</b> ממוצק ישר לגז. קרח יבש.</li><li><b>ריבוץ:</b> מגז ישר למוצק. כפור על עשב בבוקר קר.</li></ul><h3>מה משתנה ומה לא</h3><ul><li>משתנים סידור החלקיקים, תנועתם והכוחות ביניהם.</li><li>לא משתנים סוג החומר, מספר החלקיקים והמסה.</li><li>הטמפרטורה נשארת קבועה עד שכל החומר סיים לעבור. במים: היתוך וקיפאון ב-0 מעלות, רתיחה ועיבוי ב-100 מעלות. זו טמפרטורת המעבר.</li></ul>
+<p><b>אידוי או רתיחה?</b> אידוי קורה בפני הנוזל, גם בטמפרטורת החדר, כמו שלולית שמתייבשת. רתיחה קורית בכל הנוזל, בנקודת הרתיחה.</p></div></div></div></section>
+
+<style>#item{font:400 clamp(28px,4vw,40px)/1.2 "Secular One",Arial,sans-serif;margin:24px 0 18px}</style>
+<section id="sort" class="band aqua"><div class="in"><h2>לאן זה שייך?</h2><div class="row" id="decks"></div><p id="item"></p><div class="row" id="bins"></div><p id="smsg" role="status" style="margin-top:16px"></p></div></section>
+
+<style>#card{width:100%;min-height:220px;background:var(--blue);color:#fff;border:0;border-radius:16px;font:400 clamp(22px,3vw,32px)/1.35 "Secular One",Arial,sans-serif;padding:28px}#card.b{background:var(--aqua);color:var(--ink);font:600 20px/1.5 Assistant,Arial,sans-serif}</style>
+<section id="cards" class="band"><div class="in" style="max-width:760px"><h2>כרטיסיות לשינון</h2><p>לחצו על הכרטיס כדי להפוך אותו. כרטיס שיודעים יוצא מהחבילה.</p><button id="card"></button>
+<div class="row" style="margin-top:14px"><button id="know" class="go">יודעים</button><button id="again">לחזור על זה</button><button id="reset">להתחיל מחדש</button></div><p id="left" role="status" style="margin-top:12px"></p></div></section>
+
+<style>#qs{list-style:none;padding:0}#qs>li{background:var(--card);border-radius:14px;padding:20px;margin-bottom:16px}#qs h3{font:700 18px/1.45 Assistant,Arial,sans-serif}#qs label,.qq label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}#qs input[type=radio],.qq input[type=radio]{width:20px;height:20px;flex:none;accent-color:var(--hot);margin:0}#qs label:has(:checked),.qq label:has(:checked){font-weight:700;text-decoration:underline 2px var(--hot);text-underline-offset:5px}.ex{margin:12px 0 0}#weak a{color:inherit;font-weight:700}#score{font:400 clamp(24px,4vw,38px)/1.2 "Secular One",Arial,sans-serif;margin:18px 0}</style>
+<section id="exam" class="band peach"><div class="in" style="max-width:860px"><h2>מבחן אמריקאי</h2><p>20 שאלות אמריקאיות בכל סבב, מכל הנושאים. יש 60 שאלות במאגר, כך ששאלות לא חוזרות במשך שלושה סבבים. אחרי הבדיקה יופיע הסבר לכל תשובה.</p><p id="rnd" style="font-weight:700"></p><ol id="qs"></ol><div class="row"><button id="check" class="go">בדיקת המבחן</button><button id="fresh">סבב חדש</button><span id="prog"></span></div><p id="score" role="status"></p><p id="weak"></p></div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i),R=n=>Math.floor(Math.random()*n),shuf=a=>{a=[...a];for(let i=a.length;i>1;){const j=R(i--);[a[i],a[j]]=[a[j],a[i]]}return a};
+const L=s=>`<span class="ltr">${s}</span>`,fmt=n=>n.toLocaleString('en-US',{maximumFractionDigits:6});
+const num=s=>{s=String(s).replace(/[,\s]/g,'');return s===''?NaN:Number(s)};
+let S={heat:22,known:[],exam:null,done:false,score:[0,0],open:{},seen:[],hist:[],round:0,v:2};
+const save=()=>{try{localStorage.setItem('homarim',JSON.stringify(S))}catch(e){}};
+
+/* heating */
+const PTS=[[0,-20],[15,0],[32,0],[55,100],[84,100],[100,120]];
+const temp=h=>{for(let i=1;i<PTS.length;i++)if(h<=PTS[i][0]){const[a,b]=PTS[i-1],[c,d]=PTS[i];return b+(d-b)*(h-a)/(c-a)}return 120};
+let dir=1,auto=0;
+const N=49,cv=$('jar'),cx=cv.getContext('2d');let W=0,H=0,r=8,box={},P=[];
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+const phase=i=>{const h=S.heat,melt=(h-15)/17*N,boil=(h-55)/29*N;return i<boil?2:i<melt?1:0};
+function size(){const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+ const jh=H-60,jw=Math.min(W-20,jh*.95);box={x:(W-jw)/2,y:28,w:jw,h:jh-10};r=jw/25;
+ P=Array.from({length:N},(_,i)=>{const row=6-Math.floor(i/7),c=i%7;const hx=W/2+(c-3)*r*2.04,hy=box.y+box.h-r-row*r*2.04;return{hx,hy,x:hx,y:hy,vx:(Math.random()-.5)*2,vy:(Math.random()-.5)*2}});
+ for(let i=0;i<150;i++)step()}
+function step(){const t=temp(S.heat),l=box.x+r,rr=box.x+box.w-r,tp=box.y+r,b=box.y+box.h-r,k=r/10;
+ P.forEach((p,i)=>{p.f=phase(i);p.ox=p.x;p.oy=p.y;
+  if(p.f===0){const a=r*(.08+.1*(t+20)/20);p.x+=(p.hx-p.x)*.12+(Math.random()-.5)*a;p.y+=(p.hy-p.y)*.12+(Math.random()-.5)*a}
+  else if(p.f===1){const a=k*(.5+t/130);p.vx=p.vx*.94+(Math.random()-.5)*a;p.vy=p.vy*.94+(Math.random()-.5)*a+.22*k;p.x+=p.vx;p.y+=p.vy}
+  else{const v=Math.hypot(p.vx,p.vy)||1,g=k*(3.4+(t-100)/14);if(v<.2)p.vy=-1;p.vx=(p.vx+(Math.random()-.5)*.2)/v*g;p.vy=(p.vy+(Math.random()-.5)*.2)/v*g;p.x+=p.vx;p.y+=p.vy}});
+ for(let n=0;n<4;n++){for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){const a=P[i],c=P[j];if(a.f===2||c.f===2||(!a.f&&!c.f))continue;let dx=c.x-a.x,dy=c.y-a.y,d=Math.hypot(dx,dy)||.01;const o=2*r-d;if(o>0){dx/=d;dy/=d;const wa=a.f?(c.f?.5:1):0,wc=c.f?(a.f?.5:1):0;a.x-=dx*o*wa;a.y-=dy*o*wa;c.x+=dx*o*wc;c.y+=dy*o*wc}}
+ for(const p of P){if(p.x<l){p.x=l;p.vx=Math.abs(p.vx)}if(p.x>rr){p.x=rr;p.vx=-Math.abs(p.vx)}if(p.y<tp){p.y=tp;p.vy=Math.abs(p.vy)}if(p.y>b){p.y=b;p.vy=p.f===2?-Math.abs(p.vy):0}}}
+ const m=r*.35;for(const p of P)if(p.f===1){p.vx=Math.max(-m,Math.min(m,p.x-p.ox));p.vy=Math.max(-m,Math.min(m,p.y-p.oy))}}
+function draw(){cx.clearRect(0,0,W,H);const{x,y,w,h}=box,t=temp(S.heat),q=(t+20)/140;
+ cx.fillStyle='#1c2aa0';cx.beginPath();cx.roundRect(x-5,y-5,w+10,h+10,[8,8,20,20]);cx.fill();
+ for(const p of P){const g=cx.createRadialGradient(p.x-r*.35,p.y-r*.4,r*.1,p.x,p.y,r);g.addColorStop(0,'#ffd9c9');g.addColorStop(.45,'#ff8259');g.addColorStop(1,'#e34a1d');cx.fillStyle=g;cx.beginPath();cx.arc(p.x,p.y,r*.97,0,7);cx.fill()}
+ cx.strokeStyle='#d5f3fb';cx.lineWidth=4;cx.beginPath();cx.roundRect(x-5,y-5,w+10,h+10,[8,8,20,20]);cx.stroke();
+ cx.fillStyle='rgba(255,255,255,.2)';cx.beginPath();cx.roundRect(x+7,y+16,7,h*.6,4);cx.fill();
+ cx.fillStyle='#d5f3fb';cx.beginPath();cx.roundRect(x-14,y-18,w+28,15,6);cx.fill();
+ cx.fillStyle=`rgb(${110+145*q},${200-94*q},${235-174*q})`;cx.beginPath();cx.roundRect(x-10,y+h+12,w+20,13,6);cx.fill()}
+function curve(){const s=$('curve'),w=s.clientWidth,h=170,X=v=>14+v/100*(w-28),Y=t=>h-16-(t+20)/140*(h-40);
+ const T=(x,y,t,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="#fff" font-size="14" font-weight="600" font-family="Assistant,Arial">${t}</text>`,hh=S.heat;
+ s.innerHTML=`<polyline points="${PTS.map(p=>X(p[0])+','+Y(p[1])).join(' ')}" fill="none" stroke="#9fe3f5" stroke-width="4" stroke-linejoin="round"/><path d="M14 ${h-4}H${w-14}" stroke="#fff" opacity=".4"/>`
+ +T(X(23.5),Y(0)+22,'היתוך, 0°')+T(X(69.5),Y(100)-12,'רתיחה, 100°')+T(X(47),Y(50)+18,'נוזל')+T(X(5),Y(-10)-16,'מוצק')+T(X(95),Y(110)+30,'גז')
+ +`<circle cx="${X(hh)}" cy="${Y(temp(hh))}" r="9" fill="#ff6a3d" stroke="#fff" stroke-width="3"/>`}
+function heatUI(){const h=S.heat,t=Math.round(temp(h)),up=dir>0;let a,b;
+ if(h<=15)[a,b]=['מוצק','החלקיקים מסודרים, קרובים זה לזה ורועדים במקומם.'];
+ else if(h<32)[a,b]=[up?'היתוך: מוצק הופך לנוזל':'קיפאון: נוזל הופך למוצק','הטמפרטורה לא משתנה עד שכל החומר יסיים לעבור.'];
+ else if(h<=55)[a,b]=['נוזל','החלקיקים קרובים אבל לא מסודרים. הם מחליקים זה על זה ומחליפים מקומות.'];
+ else if(h<84)[a,b]=[up?'רתיחה: נוזל הופך לגז':'עיבוי: גז הופך לנוזל','הטמפרטורה לא משתנה עד שכל החומר יסיים לעבור.'];
+ else[a,b]=['גז','החלקיקים רחוקים זה מזה ונעים מהר ובחופשיות לכל הכיוונים.'];
+ const m=L((t<0?'−':'')+Math.abs(t)+'°C')+' · '+a;if($('read').innerHTML!==m)$('read').innerHTML=m;$('say').textContent=b;$('heat').value=h;curve()}
+function setHeat(v){v=Math.max(0,Math.min(100,v));if(v!==S.heat)dir=v>S.heat?1:-1;S.heat=v;heatUI();if(still.matches){for(let i=0;i<200;i++)step();draw()}}
+$('heat').oninput=e=>{auto=0;setHeat(+e.target.value);save()};
+const run=d=>{dir=d;if(still.matches)setHeat(S.heat+d*10);else auto=d;heatUI()};
+$('up').onclick=()=>run(1);$('down').onclick=()=>run(-1);$('stop').onclick=()=>{auto=0;save()};
+let seen=true;const io=new IntersectionObserver(e=>seen=e[0].isIntersecting);io.observe(cv);
+let last=0;function loop(t){if(!still.matches&&seen&&t-last>15){last=t;if(auto){setHeat(S.heat+auto*.12);if(S.heat<=0||S.heat>=100){auto=0;save()}}step();draw()}requestAnimationFrame(loop)}
+
+/* weight */
+const PL=[['כדור הארץ',500],['מאדים',185],['הירח',80]];
+function planet(i){$('planets').innerHTML=PL.map((p,j)=>`<button aria-pressed="${i===j}" data-i="${j}">${p[0]}</button>`).join('');$('wt').textContent=`משקל: בערך ${PL[i][1]} ניוטון`;$('wb').style.width=PL[i][1]/5+'%'}
+$('planets').onclick=e=>{const b=e.target.closest('button');if(b){planet(+b.dataset.i);$('planets').children[b.dataset.i].focus()}};
+
+/* volume */
+const OB=[['בלי גוף',0],['אבן',30],['גולה',10],['בובת גומי',45]];
+function cyl(i){const v=OB[i][1],lv=50+v,Y=q=>300-q*2.7,f=['','<path d="M42 296q-4-24 12-32q22-12 36 4q12 14 6 28z" fill="#6b6f8f"/><path d="M50 280q8-14 24-12" stroke="#a6aac6" stroke-width="4" fill="none"/>','<circle cx="70" cy="284" r="13" fill="#ff6a3d"/><circle cx="66" cy="279" r="4" fill="#ffd9c9"/>','<rect x="50" y="250" width="40" height="46" rx="16" fill="#ff6a3d"/><circle cx="70" cy="236" r="18" fill="#ff8f6b"/><circle cx="64" cy="234" r="2.5" fill="#12163d"/><circle cx="76" cy="234" r="2.5" fill="#12163d"/>'][i];
+ let s=`<rect x="32" y="${Y(lv)}" width="76" height="${300-Y(lv)}" fill="#4aa9e8" opacity=".75"/>${f}`;
+ for(let q=0;q<=100;q+=10)s+=`<path d="M108 ${Y(q)}h${q%50?-14:-24}" stroke="var(--ink)" stroke-width="2"/><text x="114" y="${Y(q)+(q?5:-1)}" font-size="14" font-family="Assistant,Arial" fill="var(--ink)">${q}</text>`;
+ $('cyl').innerHTML=s+'<path d="M30 14v286h80V14M14 303h112v12H14z" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round"/>';
+ $('objs').innerHTML=OB.map((o,j)=>`<button aria-pressed="${i===j}" data-i="${j}">${o[0]}</button>`).join('');
+ $('vcalc').innerHTML=i?`המים עלו מ-50 ל-${lv} מ״ל.<br>${L(`${lv} − 50 = ${v}`)}<br><b>נפח הגוף: ${v} סמ״ק</b>`:'במשורה 50 מ״ל מים. הכניסו גוף ובדקו בכמה הם עולים.'}
+$('objs').onclick=e=>{const b=e.target.closest('button');if(b){cyl(+b.dataset.i);$('objs').children[b.dataset.i].focus()}};
+
+/* conversions */
+const U=[['טון','ק״ג'],['ק״ג','גרם'],['גרם','מ״ג'],['מ״ק','ליטר'],['ליטר','מ״ל'],['ליטר','סמ״ק']];let C,tried=false;
+function conv(){const u=U[R(U.length)],big=[2,3,5,7,12,.5,.25,1.5,2.3,.75,4.2,.08][R(12)],d=R(2);
+ C=d?{n:big,a:big*1000,f:u[0],t:u[1],d}:{n:big*1000,a:big,f:u[1],t:u[0],d};tried=false;
+ $('conv').innerHTML=`${L(fmt(C.n))} ${C.f} = ? ${C.t}`;$('cu').textContent=C.t;$('cin').value='';$('cmsg').textContent=''}
+const cs=()=>$('cscore').textContent=S.score[1]?`נכון בניסיון ראשון: ${S.score[0]} מתוך ${S.score[1]}`:'';
+$('cf').onsubmit=e=>{e.preventDefault();const v=num($('cin').value),m=$('cmsg');if(isNaN(v)){m.className='';m.textContent='כתבו מספר ואז לחצו על בדיקה.';return}
+ const good=Math.abs(v-C.a)<1e-9*Math.max(1,C.a);if(!tried){tried=true;S.score[1]++;if(good)S.score[0]++;save();cs()}
+ m.className=good?'ok':'bad';m.innerHTML=good?`נכון! ${L(`${fmt(C.n)} ${C.d?'×':'÷'} 1,000 = ${fmt(C.a)}`)}`:C.d?`עוד לא. ${C.f} היא יחידה גדולה מ${C.t}, ולכן מכפילים ב-1,000.`:`עוד לא. ${C.f} היא יחידה קטנה מ${C.t}, ולכן מחלקים ב-1,000.`};
+$('cnext').onclick=()=>{conv();$('cin').focus()};
+
+/* states */
+$('st').innerHTML=[['דוגמאות בטמפרטורת החדר','ברזל, עץ, זכוכית','מים, שמן, כספית','חמצן, פחמן דו-חמצני'],['צורה','קבועה','משתנה לפי הכלי','משתנה, ממלא את הכלי'],['נפח','קבוע','קבוע','משתנה'],['זורם?','לא','כן','כן'],['אפשר לדחוס?','לא','כמעט שלא','כן, כי המרווחים גדולים'],['מרחק בין החלקיקים','קרובים מאוד','קרובים','רחוקים מאוד'],['סידור','מסודרים','לא מסודרים','לא מסודרים'],['תנועה','רועדים (נדים) במקום','מחליקים זה על זה ומחליפים מקומות','מהירה וחופשית לכל הכיוונים'],['כוחות משיכה','חזקים מאוד','חזקים','חלשים מאוד']].map(a=>`<tr><th>${a[0]}</th>${['מוצק','נוזל','גז'].map((n,i)=>`<td data-l="${n}">${a[i+1]}</td>`).join('')}</tr>`).join('');
+
+/* transitions: solid right, gas left */
+{const ar=(x1,x2,y,t,c)=>{const s=Math.sign(x2-x1);return`<path d="M${x1} ${y}H${x2-s*8}" stroke="${c}" stroke-width="5"/><path d="M${x2} ${y}l${-s*14}-9v18z" fill="${c}"/><text x="${(x1+x2)/2}" y="${y-13}">${t}</text>`};
+const h='#ff8f6b',c='#9fe3f5',bow=(y,q,s,col,t,ty)=>{const a=s>0?560:80,b=s>0?80:560;return`<path d="M${a} ${y}Q320 ${q} ${b} ${y}" fill="none" stroke="${col}" stroke-width="5"/><path d="M${b} ${y+(q<y?6:-6)}l-9 ${q<y?-15:15}h18z" fill="${col}"/><text x="320" y="${ty}">${t}</text>`};
+$('tri').innerHTML=ar(510,378,160,'היתוך',h)+ar(262,130,160,'אידוי/רתיחה',h)+ar(130,262,214,'עיבוי',c)+ar(378,510,214,'קיפאון',c)+bow(112,0,1,h,'המראה',42)+bow(238,350,-1,c,'ריבוץ',322)
++[['גז',75,'#ffd0bf'],['נוזל',320,'#9fe3f5'],['מוצק',565,'#fff']].map(a=>`<rect x="${a[1]-50}" y="124" width="100" height="104" rx="14" fill="${a[2]}"/><text class="n" x="${a[1]}" y="184">${a[0]}</text>`).join('')}
+
+/* sorting */
+const D=[['פעולה או תהליך',['פעולה','תהליך'],[['הקפאה',0],['קיפאון',1],['חימום',0],['היתוך',1],['הרתחה',0],['עיבוי',1],['קירור',0],['אידוי',1]]],
+['מוצק, נוזל או גז',['מוצק','נוזל','גז'],[['ממלא את כל הכלי',2],['צורה קבועה',0],['נפח קבוע, אבל צורה משתנה',1],['חלקיקים רועדים במקום',0],['קל לדחוס אותו',2],['חלקיקים מחליקים זה על זה',1],['כוחות המשיכה חלשים מאוד',2],['כספית בטמפרטורת החדר',1],['אדי מים',2],['קרח',0]]],
+['מסה, נפח או משקל',['מסה','נפח','משקל'],[['ניוטון',2],['גרם',0],['ליטר',1],['סמ״ק',1],['מאזני כפות',0],['משורה',1],['מד כוח',2],['כמות החומר',0],['המקום שהגוף תופס',1],['קטן יותר על הירח',2]]]];
+let dk=0,Q=[],cur;
+function deck(i){dk=i;Q=shuf(D[i][2]);$('decks').innerHTML=D.map((d,j)=>`<button aria-pressed="${i===j}" data-i="${j}">${d[0]}</button>`).join('');$('bins').innerHTML=D[i][1].map((b,j)=>`<button data-i="${j}">${b}</button>`).join('');$('smsg').textContent='';item()}
+function item(){if(!Q.length)Q=shuf(D[dk][2]);cur=Q.pop();$('item').textContent=cur[0]}
+$('decks').onclick=e=>{const b=e.target.closest('button');if(b){deck(+b.dataset.i);$('decks').children[b.dataset.i].focus()}};
+$('bins').onclick=e=>{const b=e.target.closest('button');if(!b)return;const g=+b.dataset.i===cur[1],m=$('smsg');m.className=g?'ok':'bad';m.innerHTML=`${g?'נכון':'לא מדויק'}: ${cur[0]} – <b>${D[dk][1][cur[1]]}</b>`;if(!g)Q.unshift(cur);item()};
+
+/* flashcards */
+const F=[['מהו גוף?','כל דבר, חי או דומם, שעשוי מחומרים.'],['מהי מסה?','כמות החומר שיש בגוף.'],['מהו נפח?','המקום שהגוף תופס במרחב.'],['מהו משקל?','הכוח שבו כדור הארץ מושך את הגוף. נמדד בניוטון.'],['מהם ברוטו, טרה ונטו?','ברוטו: המכל עם החומר. טרה: המכל הריק. נטו: החומר לבדו, כלומר ברוטו פחות טרה.'],['מה אומר חוק שימור המסה?','אם לא מוסיפים ולא גורעים חומר, המסה לא משתנה.'],['איך מודדים נפח של אבן?','מכניסים אותה למשורה עם מים. נפח האבן שווה להפרש בין נפח המים אחרי ולפני.'],['כמה מ״ל יש בליטר?','1,000 מ״ל, שהם גם 1,000 סמ״ק.'],['כמה ליטרים יש במ״ק?','1,000 ליטר.'],['מהו היתוך?','מעבר ממוצק לנוזל.'],['מהו קיפאון (התמצקות)?','מעבר מנוזל למוצק.'],['מהי פלסמה?','מצב צבירה רביעי, שנוצר כשמחממים גז לטמפרטורה גבוהה מאוד.'],['מהי טמפרטורת המעבר?','הטמפרטורה שבה החומר עובר ממצב צבירה אחד לאחר. היא לא משתנה עד סוף המעבר.'],['מהו אידוי?','מעבר מנוזל לגז.'],['מהו עיבוי?','מעבר מגז לנוזל.'],['מהי המראה?','מעבר ישיר ממוצק לגז.'],['מהו ריבוץ?','מעבר ישיר מגז למוצק.'],['מה ההבדל בין פעולה לתהליך?','פעולה היא מה שאנחנו עושים, כמו הקפאה. תהליך הוא מה שקורה לחומר, כמו קיפאון.'],['מה קורה לטמפרטורה בזמן ההיתוך?','היא נשארת קבועה עד שכל החומר ניתך.'],['למה אפשר לדחוס גז?','כי המרווחים בין חלקיקי הגז גדולים מאוד.'],['למה נוזל מקבל את צורת הכלי?','כי החלקיקים מחליקים זה על זה, מחליפים מקומות ומסתדרים מחדש.'],['למה מוצק שומר על צורתו?','כי כוחות המשיכה בין החלקיקים חזקים מאוד, והם רק רועדים במקומם.']];
+let pile=[],side=0;
+function card(){const c=$('card'),d=!pile.length;c.className=side&&!d?'b':'';c.textContent=d?'כל הכרטיסים נלמדו. כל הכבוד!':F[pile[0]][side];$('left').textContent=d?'':`נשארו ${pile.length} מתוך ${F.length}`;$('know').disabled=$('again').disabled=d}
+$('card').onclick=()=>{side^=1;card()};$('know').onclick=()=>{S.known.push(pile.shift());side=0;save();card()};$('again').onclick=()=>{pile.push(pile.shift());side=0;card()};
+$('reset').onclick=()=>{S.known=[];pile=shuf(F.keys());side=0;save();card()};
+
+/* exam bank: topic, question, options (first is correct), explanation */
+const B=[
+['b','מהו גוף?',['כל דבר, חי או דומם, שעשוי מחומרים','רק דבר חי','רק דבר מוצק','רק דבר שאפשר להרים'],'גם אבן, גם חתול וגם האוויר שבבלון הם גופים.'],
+['b','מהי מסה?',['כמות החומר שיש בגוף','המקום שהגוף תופס במרחב','הכוח שמושך את הגוף לכדור הארץ','מידת החום של הגוף'],'המקום שהגוף תופס הוא נפח, וכוח המשיכה הוא משקל.'],
+['b','מהו נפח?',['המקום שהגוף תופס במרחב','כמות החומר שבגוף','הכוח שהגוף מפעיל על הרצפה','שטח הפנים של הגוף'],'את הנפח מסמנים באות V.'],
+['b','כדורסל ובלון תופסים אותו מקום. מה שונה ביניהם?',['המסה','הנפח','לבלון אין נפח','לבלון אין מסה'],'הנפח שווה, אבל בכדורסל יש יותר חומר ולכן המסה גדולה יותר.'],
+['b','איזה מהבאים אינו חומר?',['אור','אוויר','מים','עץ'],'לאור אין מסה והוא לא תופס מקום. לאוויר יש גם מסה וגם נפח.'],
+['b','שני גופים הם בעלי אותה מסה. מה בטוח נכון?',['יש בהם אותה כמות חומר','יש להם אותו נפח','הם עשויים מאותו חומר','הם באותו מצב צבירה'],'מסה שווה פירושה כמות חומר שווה. ק״ג נוצות תופס הרבה יותר מקום מק״ג ברזל.'],
+['m','באיזה כלי מודדים מסה?',['מאזניים','משורה','סרגל','מד כוח'],'משורה מודדת נפח, סרגל מודד אורך ומד כוח מודד משקל.'],
+['m','מועכים כדור פלסטלינה לצורת נקניק. מה קורה למסה?',['היא לא משתנה','היא גדלה','היא קטנה','תלוי באורך הנקניק'],'לא הוספנו חומר ולא גרענו, ולכן המסה נשמרת.'],
+['m','צנצנת מלאה בדבש: 980 גרם. הצנצנת הריקה: 230 גרם. מה מסת הדבש?',['750 גרם','1,210 גרם','650 גרם','980 גרם'],`נטו הוא ברוטו פחות טרה: ${L('980 − 230 = 750')} גרם.`],
+['m','מה פירוש המילה טרה?',['מסת המכל הריק','מסת החומר לבדו','מסת המכל עם החומר','נפח המכל'],'ברוטו הוא המכל עם החומר, ונטו הוא החומר לבדו.'],
+['m','קוביית קרח של 40 גרם ניתכה בכוס סגורה. מה מסת המים שנוצרו?',['40 גרם','פחות מ-40 גרם','יותר מ-40 גרם','0 גרם'],'בשינוי מצב צבירה המסה נשמרת.'],
+['m','חותכים תפוח של 180 גרם לארבעה חלקים ושוקלים את כולם יחד. מה תראה המדידה?',['180 גרם','45 גרם','720 גרם','90 גרם'],'החלוקה לא משנה את כמות החומר הכוללת. 45 גרם היא מסת רבע אחד, אם הרבעים שווים.'],
+['m','מאזני כפות מאוזנים. בכף אחת יש תפוז, ובשנייה אבני מסה של 100, 50 ו-20 גרם. מה מסת התפוז?',['170 גרם','150 גרם','100 גרם','17 גרם'],`כשהכפות מאוזנות המסות שוות: ${L('100 + 50 + 20 = 170')} גרם.`],
+['m','כדור 250 גרם, בקבוק 1.2 ק״ג וקופסה 850 גרם. מה המסה הכוללת?',['2,300 גרם','1,101.2 גרם','1,220 גרם','2,100 גרם'],`קודם ממירים: 1.2 ק״ג הם 1,200 גרם. ואז ${L('250 + 1,200 + 850 = 2,300')} גרם.`],
+['m','ממיסים 10 גרם סוכר ב-200 גרם מים. מה מסת התמיסה?',['210 גרם','200 גרם','190 גרם','10 גרם'],'הסוכר לא נעלם, רק התפזר במים. לכן המסות מתחברות.'],
+['w','אסטרונאוט טס מכדור הארץ לירח. מה קורה למסה ולמשקל שלו?',['המסה נשארת והמשקל קטן','המסה קטנה והמשקל נשאר','שניהם קטנים','שניהם נשארים'],'כמות החומר לא השתנתה, אבל הירח מושך בכוח קטן יותר.'],
+['w','באיזו יחידה מודדים משקל במדע?',['ניוטון','קילוגרם','ליטר','סמ״ק'],'משקל הוא כוח, וכוח נמדד בניוטון. קילוגרם היא יחידה של מסה.'],
+['w','באיזה כלי מודדים משקל?',['מד כוח','משורה','מאזני כפות','מזרק'],'מאזני כפות משווים מסות. מד כוח (דינמומטר) מודד את כוח המשיכה.'],
+['w','מהו משקל?',['הכוח שבו כדור הארץ מושך את הגוף','כמות החומר בגוף','המקום שהגוף תופס','מספר החלקיקים בגוף'],'משקל הוא כוח, ולכן הוא תלוי במקום שבו הגוף נמצא.'],
+['w','מה המשקל המקורב על כדור הארץ של שק אורז שמסתו 5 ק״ג?',['50 ניוטון','5 ניוטון','500 ניוטון','15 ניוטון'],`כל ק״ג שוקל בערך 10 ניוטון: ${L('5 × 10 = 50')}.`],
+['w','גוף שוקל על כדור הארץ 120 ניוטון. כמה בערך הוא ישקול על הירח?',['20 ניוטון','120 ניוטון','720 ניוטון','12 ניוטון'],`על הירח המשקל קטן בערך פי 6: ${L('120 ÷ 6 = 20')}.`],
+['w','מסה של סלע היא 12 ק״ג על כדור הארץ. מה המסה שלו על הירח?',['12 ק״ג','2 ק״ג','72 ק״ג','0 ק״ג'],'המסה זהה בכל מקום. רק המשקל משתנה.'],
+['w','איזה משפט נכון?',['גוף עם מסה גדולה יותר גם שוקל יותר באותו מקום','מסה ומשקל הם אותו דבר','המשקל קבוע בכל מקום ביקום','מסה נמדדת בניוטון'],'באותו מקום, ככל שיש יותר חומר כוח המשיכה עליו גדול יותר.'],
+['w','גוף שוקל על כדור הארץ בערך 30 ניוטון. מה בערך המסה שלו?',['3 ק״ג','30 ק״ג','300 ק״ג','3 גרם'],`10 ניוטון הם בערך המשקל של 1 ק״ג: ${L('30 ÷ 10 = 3')}.`],
+['v','במשורה 60 מ״ל מים. הכניסו אבן והמים עלו ל-85 מ״ל. מה נפח האבן?',['25 סמ״ק','85 סמ״ק','145 סמ״ק','60 סמ״ק'],`${L('85 − 60 = 25')} סמ״ק.`],
+['v','מה נפחה של תיבה שמידותיה 10, 4 ו-2 ס״מ?',['80 סמ״ק','16 סמ״ק','40 סמ״ק','800 סמ״ק'],`אורך כפול רוחב כפול גובה: ${L('10 × 4 × 2 = 80')} סמ״ק.`],
+['v','מעבירים 200 מ״ל מיץ מכוס גבוהה לקערה רחבה. מה משתנה?',['הצורה בלבד','הנפח בלבד','הצורה והנפח','המסה'],'נוזל מקבל את צורת הכלי, אבל הנפח והמסה נשמרים.'],
+['v','איך כדאי למדוד את הנפח של מפתח?',['להכניס אותו למשורה עם מים','למדוד את אורכו בסרגל','להניח אותו על מאזניים','לתלות אותו על מד כוח'],'למפתח אין צורה מסודרת, ולכן בודקים בכמה עלו המים.'],
+['v','איך קוראים נכון את נפח הנוזל במשורה?',['כשהעיניים בגובה פני הנוזל','כשמסתכלים מלמעלה','כשמסתכלים מלמטה','כשהמשורה מוטה הצידה'],'מבט מלמעלה או מלמטה גורם לטעות בקריאה.'],
+['v','למה שווה סמ״ק אחד?',['1 מ״ל','1 ליטר','10 מ״ל','1,000 מ״ל'],'סמ״ק ומ״ל הם שני שמות לאותו נפח.'],
+['v','הכניסו למשורה 3 גולות זהות, והמים עלו מ-40 מ״ל ל-52 מ״ל. מה נפח גולה אחת?',['4 סמ״ק','12 סמ״ק','52 סמ״ק','36 סמ״ק'],`שלוש הגולות יחד: ${L('52 − 40 = 12')}. גולה אחת: ${L('12 ÷ 3 = 4')} סמ״ק.`],
+['v','הגוף צף, וחלק ממנו בולט מעל המים. מה הבעיה במדידת הנפח שלו?',['נמדד רק הנפח של החלק השקוע','נמדדת המסה ולא הנפח','אין בעיה, המדידה מדויקת','נמדד נפח גדול מדי'],'רק החלק השקוע דוחק מים, ולכן צריך לשקע את כל הגוף.'],
+['v','איזה נפח הוא הגדול ביותר?',['1.5 ליטר','750 סמ״ק','1,000 מ״ל','180 מ״ל'],'ממירים הכול למ״ל: 1.5 ליטר הם 1,500 מ״ל.'],
+['u','3.5 ק״ג הם כמה גרם?',['3,500','350','35','0.0035'],'מיחידה גדולה לקטנה מכפילים ב-1,000.'],
+['u','400 מ״ל הם כמה ליטר?',['0.4','4','40','400,000'],`מיחידה קטנה לגדולה מחלקים: ${L('400 ÷ 1,000 = 0.4')}.`],
+['u','2 מ״ק הם כמה ליטר?',['2,000','200','20','0.002'],'במ״ק אחד יש 1,000 ליטר.'],
+['u','4,500 ק״ג הם כמה טון?',['4.5','45','450','4,500,000'],`${L('4,500 ÷ 1,000 = 4.5')} טון.`],
+['u','בגלולת תרופה יש 500 מ״ג של חומר. כמה גרם זה?',['0.5','5','50','500,000'],`${L('500 ÷ 1,000 = 0.5')} גרם.`],
+['u','כמה כוסות של 250 מ״ל אפשר למלא מבקבוק של 1.5 ליטר?',['6','4','5','15'],`1.5 ליטר הם 1,500 מ״ל, ו-${L('1,500 ÷ 250 = 6')}.`],
+['u','איזו המרה נכונה?',['60 גרם הם 0.06 ק״ג','60 גרם הם 0.6 ק״ג','60 גרם הם 6 ק״ג','60 גרם הם 60,000 ק״ג'],`${L('60 ÷ 1,000 = 0.06')}.`],
+['u','מה המסה הגדולה ביותר?',['0.02 טון','15 ק״ג','9,000 גרם','800,000 מ״ג'],'בק״ג: 0.02 טון הם 20, 9,000 גרם הם 9, ו-800,000 מ״ג הם 0.8.'],
+['u','ממירים מליטר למ״ל. מה עושים?',['מכפילים ב-1,000','מחלקים ב-1,000','מכפילים ב-100','מחלקים ב-10'],'ליטר היא יחידה גדולה ממ״ל, ולכן המספר גדל.'],
+['s','באיזה מצב צבירה משתנים גם הצורה וגם הנפח לפי הכלי?',['גז','נוזל','מוצק','נוזל וגז'],'חלקיקי הגז מתפשטים בכל הכלי. בנוזל הנפח קבוע.'],
+['s','מדוע אפשר לדחוס אוויר במזרק סגור?',['יש מרווחים גדולים בין החלקיקים','החלקיקים עצמם מתכווצים','כוחות המשיכה ביניהם חזקים','חלק מהחלקיקים נעלמים'],'הדחיסה מקרבת את החלקיקים. הגודל והמספר שלהם לא משתנים.'],
+['s','איך נעים החלקיקים במוצק?',['רועדים במקומם','לא נעים בכלל','מחליקים זה על זה','נעים בחופשיות'],'גם במוצק החלקיקים בתנועה מתמדת, אבל הם לא עוברים ממקום למקום.'],
+['s','מה יש בין החלקיקים של חומר?',['ריק','אוויר','מים','חלקיקים קטנים יותר של אבק'],'לפי מודל החלקיקים, ברווחים שבין החלקיקים אין שום חומר.'],
+['s','באיזה מצב צבירה כוחות המשיכה בין החלקיקים הם החלשים ביותר?',['גז','נוזל','מוצק','הם שווים בכולם'],'לכן חלקיקי הגז מתרחקים ונעים בחופשיות.'],
+['s','החלקיקים קרובים, לא מסודרים ומחליפים מקומות. באיזה מצב צבירה החומר?',['נוזל','מוצק','גז','אי אפשר לדעת'],'במוצק הם מסודרים, ובגז הם רחוקים זה מזה.'],
+['s','איזו קבוצה כוללת רק חומרים שהם נוזלים בטמפרטורת החדר?',['מים, שמן, כספית','מים, קרח, חלב','חמצן, שמן, כוהל','ברזל, כספית, מים'],'כספית היא מתכת נוזלית בטמפרטורת החדר. קרח וברזל מוצקים, וחמצן הוא גז.'],
+['s','מדוע נוזל מקבל את צורת הכלי?',['החלקיקים מחליקים זה על זה','החלקיקים משנים את צורתם','החלקיקים מתרחקים מאוד זה מזה','אין בין החלקיקים כוחות משיכה'],'החלקיקים מחליפים מקומות ומסתדרים מחדש, אבל נשארים קרובים.'],
+['s','מהו הסדר הנכון של מצבי הצבירה בפעולת חימום?',['מוצק, נוזל, גז, פלסמה','פלסמה, גז, נוזל, מוצק','מוצק, גז, נוזל, פלסמה','נוזל, מוצק, פלסמה, גז'],'ככל שמחממים, החלקיקים נעים מהר יותר וחופשיים יותר.'],
+['c','טיפות מים מופיעות על הצד החיצוני של כוס קרה. איזה תהליך קרה?',['עיבוי','אידוי','היתוך','קיפאון'],'אדי מים מהאוויר התקררו והפכו לנוזל.'],
+['c','שוקולד נמס בסיר. מהן הפעולה והתהליך?',['פעולה: חימום, תהליך: היתוך','פעולה: היתוך, תהליך: חימום','פעולה: הרתחה, תהליך: אידוי','פעולה: קירור, תהליך: קיפאון'],'אנחנו מחממים, והשוקולד עובר היתוך ממוצק לנוזל.'],
+['c','מחממים קרח בזמן שהוא ניתך. מה קורה לטמפרטורה עד שכל הקרח ניתך?',['היא נשארת 0 מעלות','היא עולה בהדרגה','היא יורדת','היא קופצת ל-100 מעלות'],'עד סוף המעבר החום משמש לשינוי מצב הצבירה ולא להעלאת הטמפרטורה.'],
+['c','מה משתנה כשמים הופכים לאדים?',['סידור החלקיקים ותנועתם','סוג החומר','מספר החלקיקים','המסה'],'זה שינוי פיזיקלי: החומר, מספר החלקיקים והמסה נשארים.'],
+['c','שלולית מתייבשת ביום של 25 מעלות. איזה תהליך זה?',['אידוי','רתיחה','המראה','עיבוי'],'אידוי קורה בפני הנוזל גם הרחק מתחת לנקודת הרתיחה.'],
+['c','איך נקרא מעבר ישיר ממוצק לגז?',['המראה','ריבוץ','אידוי','היתוך'],'המעבר ההפוך, מגז למוצק, הוא ריבוץ.'],
+['c','איזה שם נוסף יש לתהליך הקיפאון?',['התמצקות','המראה','ריבוץ','עיבוי'],'הנוזל הופך למוצק, ולכן התהליך נקרא גם התמצקות.'],
+['c','איזו מהמילים מתארת פעולה ולא תהליך?',['הקפאה','קיפאון','היתוך','עיבוי'],'הקפאה היא מה שאנחנו עושים. קיפאון הוא מה שקורה לחומר.'],
+['c','מחממים נוזל בכלי סגור עד שכולו הפך לגז. האם החומר ממלא עכשיו את כל הכלי?',['כן, כי חלקיקי הגז מתפשטים בכל הכלי','כן, כי נוזל מקבל את צורת הכלי','לא, כי לגז יש נפח קבוע','לא, כי המסה שלו נשמרת'],'נוזל לא בהכרח ממלא את הכלי. גז תמיד ממלא אותו.']];
+const TN={b:'מושגים',m:'מסה',w:'משקל',v:'נפח',u:'המרות',s:'מצבי צבירה',c:'מעברים'},TA={b:'basics',m:'mass',w:'weight',v:'volume',u:'units',s:'states',c:'changes'},QU={b:2,m:3,w:3,v:3,u:3,s:3,c:3};
+/* practice per topic: m = multiple choice, o = open [question, model answer, must-have points] */
+const PR={
+b:{m:[['לאיזה מהבאים יש גם מסה וגם נפח?',['אוויר','צל','אור','חום'],'האוויר הוא חומר: הוא תופס מקום ויש לו מסה.'],['ק״ג כותנה וק״ג ברזל. מה נכון?',['המסה שווה והנפח שונה','המסה שונה והנפח שווה','המסה והנפח שווים','הברזל כבד יותר'],'בשניהם כמות חומר של 1 ק״ג, אבל הכותנה תופסת יותר מקום.'],['מנפחים עוד בלון שכבר יש בו אוויר. מה גדל?',['גם המסה וגם הנפח','רק הנפח','רק המסה','אף אחד מהם'],'הוספנו חומר (אוויר), והבלון תופס יותר מקום.']],
+o:[['איך אפשר להוכיח שלאוויר יש נפח?','אפשר להכניס כוס הפוכה וישרה לתוך קערת מים. המים לא ממלאים את הכוס, כי האוויר שבתוכה כבר תופס את המקום.',['תיאור של ניסוי','אוויר תופס מקום']],['הסבירו את ההבדל בין מסה לנפח, והביאו דוגמה לשני גופים בעלי נפח דומה ומסה שונה.','מסה היא כמות החומר שבגוף, ונפח הוא המקום שהגוף תופס. לדוגמה, כדורסל ובלון באותו גודל: הנפח דומה, אבל בכדורסל יש יותר חומר.',['הגדרת מסה','הגדרת נפח','דוגמה מתאימה']]]},
+m:{m:[['קופסה מלאה בתה: 340 גרם. הקופסה הריקה: 90 גרם. מהו הנטו?',['250 גרם','430 גרם','340 גרם','90 גרם'],`${L('340 − 90 = 250')} גרם.`],['פירקו מגדל לבנים ובנו ממנו בית מכל הלבנים. מה קרה למסה?',['נשארה אותו דבר','גדלה','קטנה','תלוי בגובה הבית'],'אותן לבנים, ולכן אותה כמות חומר.'],['איזו יחידה מתאימה למדידת מסה של משאית?',['טון','מיליגרם','ליטר','ניוטון'],'טון הוא 1,000 ק״ג. ליטר מודד נפח וניוטון מודד משקל.']],
+o:[['תארו שלב אחר שלב איך מודדים את המסה של מיץ שנמצא בכוס.','מודדים את הכוס עם המיץ (ברוטו). מודדים את הכוס כשהיא ריקה ויבשה (טרה). מחסרים: ברוטו פחות טרה, ומקבלים את מסת המיץ (נטו).',['ברוטו','טרה','חיסור לקבלת נטו']],['השאירו כוס פתוחה עם 100 גרם מים על אדן החלון. אחרי יומיים נשארו 90 גרם. האם חוק שימור המסה הופר? נמקו.','לא. 10 גרם מים התאדו ועברו לאוויר. אם נחבר את המים שנשארו ואת האדים נקבל 100 גרם. בכלי סגור המסה לא הייתה משתנה.',['החוק לא הופר','חלק מהמים התאדו','המסה הכוללת נשמרה']]]},
+w:{m:[['על איזה גוף אותו אסטרונאוט ישקול הכי הרבה?',['כדור הארץ','הירח','מאדים','המשקל שווה בכולם'],'מבין השלושה, כדור הארץ מושך בכוח הגדול ביותר.'],['מה המשקל המקורב על כדור הארץ של תיק שמסתו 8 ק״ג?',['80 ניוטון','8 ניוטון','800 ניוטון','18 ניוטון'],`${L('8 × 10 = 80')} ניוטון.`],['מה לא משתנה כשחללית עוברת מכדור הארץ למאדים?',['המסה שלה','המשקל שלה','כוח המשיכה שפועל עליה','גם המסה וגם המשקל משתנים'],'כמות החומר בחללית לא תלויה במקום (אם לא שורפים דלק בדרך).']],
+o:[['דנה אמרה: "אני שוקלת 45 ק״ג". מה לא מדויק מבחינה מדעית, ואיך צריך לומר?','קילוגרם הוא יחידה של מסה ולא של משקל. נכון לומר: "המסה שלי היא 45 ק״ג". המשקל שלה על כדור הארץ הוא בערך 450 ניוטון.',['ק״ג מודד מסה','משקל נמדד בניוטון']],['כתבו שלושה הבדלים בין מסה למשקל.','מסה היא כמות חומר, ומשקל הוא כוח משיכה. מסה נמדדת בק״ג במאזניים, ומשקל נמדד בניוטון במד כוח. המסה קבועה בכל מקום, והמשקל משתנה ממקום למקום.',['הגדרות','יחידות או כלי מדידה','קבוע לעומת משתנה']]]},
+v:{m:[['קובייה שאורך כל צלע שלה 3 ס״מ. מה הנפח?',['27 סמ״ק','9 סמ״ק','6 סמ״ק','12 סמ״ק'],`${L('3 × 3 × 3 = 27')} סמ״ק.`],['באיזה כלי כדאי למדוד 8 מ״ל תרופה?',['מזרק','סרגל','מאזניים','דלי'],'מזרק קטן מאפשר מדידה מדויקת של נפח קטן.'],['במשורה מים ואבן, ויחד הם מגיעים ל-95 מ״ל. נפח האבן 35 סמ״ק. כמה מים יש?',['60 מ״ל','130 מ״ל','95 מ״ל','35 מ״ל'],`${L('95 − 35 = 60')} מ״ל.`]],
+o:[['תארו ניסוי למדידת הנפח של אבן.','ממלאים משורה במים ורושמים את הנפח. מכניסים את האבן בזהירות עד שהיא שקועה כולה, ורושמים את הנפח החדש. מחסרים את הנפח הראשון מהשני, וההפרש הוא נפח האבן.',['נפח לפני','אבן שקועה כולה','נפח אחרי וחיסור']],['מדוע אי אפשר למדוד כך את הנפח של קוביית סוכר?','הסוכר מתמוסס במים, ולכן הקובייה לא נשארת שלמה והמדידה לא תהיה נכונה. אפשר למדוד את הצלעות בסרגל ולהכפיל.',['הסוכר מתמוסס','הצעה לדרך אחרת']]]},
+u:{m:[['0.25 ליטר הם כמה סמ״ק?',['250','25','2,500','0.00025'],`${L('0.25 × 1,000 = 250')}.`],['2 טון הם כמה גרם?',['2,000,000','2,000','20,000','200,000'],'שני צעדים: 2 טון הם 2,000 ק״ג, ו-2,000 ק״ג הם 2,000,000 גרם.'],['750 גרם ועוד 1.5 ק״ג הם יחד:',['2.25 ק״ג','751.5 ק״ג','9 ק״ג','2.25 גרם'],`750 גרם הם 0.75 ק״ג, ו-${L('0.75 + 1.5 = 2.25')} ק״ג.`]],
+o:[['הסבירו איך יודעים אם להכפיל או לחלק ב-1,000, והביאו דוגמה לכל מקרה.','מיחידה גדולה לקטנה מכפילים, כי צריך יותר יחידות קטנות: 3 ק״ג הם 3,000 גרם. מיחידה קטנה לגדולה מחלקים: 500 מ״ל הם 0.5 ליטר.',['גדולה לקטנה: מכפילים','קטנה לגדולה: מחלקים','שתי דוגמאות נכונות']],['סדרו מהקטן לגדול והציגו את ההמרות: 1.2 ליטר, 900 מ״ל, 1,050 סמ״ק, 0.8 ליטר.','ממירים למ״ל: 1,200, 900, 1,050, 800. הסדר: 0.8 ליטר, 900 מ״ל, 1,050 סמ״ק, 1.2 ליטר.',['המרה ליחידה אחת','סדר נכון']]]},
+s:{m:[['מרססים בושם בפינת החדר, ואחרי זמן מריחים אותו בכל החדר. מדוע?',['חלקיקי הגז נעים לכל הכיוונים','הבושם הפך למוצק','החלקיקים גדלו','אין בחדר אוויר'],'החלקיקים נעים בחופשיות ומתפזרים בין חלקיקי האוויר.'],['איזו תכונה משותפת לנוזל ולגז?',['שניהם זורמים','לשניהם נפח קבוע','שניהם נדחסים בקלות','לשניהם צורה קבועה'],'לנוזל נפח קבוע, אבל לגז לא. רק גז נדחס בקלות.'],['מעבירים אבן מקופסה לכוס. מה משתנה?',['לא הצורה ולא הנפח','הצורה','הנפח','הצורה והנפח'],'למוצק צורה ונפח קבועים.']],
+o:[['הסבירו בעזרת מודל החלקיקים מדוע אפשר לדחוס גז אבל לא מוצק.','בגז החלקיקים רחוקים מאוד זה מזה, ולכן אפשר לקרב אותם. במוצק הם כבר קרובים מאוד, וכמעט אין רווח שאפשר לצמצם.',['מרחק גדול בגז','מרחק קטן במוצק']],['השוו בין מוצק, נוזל וגז לפי סידור החלקיקים, תנועתם והכוחות ביניהם. הביאו דוגמה לכל מצב.','מוצק (ברזל): מסודרים וקרובים, רועדים במקום, כוחות חזקים מאוד. נוזל (מים): קרובים ולא מסודרים, מחליקים ומחליפים מקומות, כוחות חזקים. גז (חמצן): רחוקים ולא מסודרים, נעים מהר לכל כיוון, כוחות חלשים מאוד.',['סידור','תנועה','כוחות','שלוש דוגמאות']]]},
+c:{m:[['בגדים רטובים מתייבשים על החבל. איזה תהליך קורה?',['אידוי','עיבוי','קיפאון','היתוך'],'המים הנוזליים הופכים לאדי מים.'],['באיזו טמפרטורה קופאים מים?',['0 מעלות','100 מעלות','25 מעלות','מינוס 20 מעלות'],'נקודת הקיפאון ונקודת ההיתוך של מים הן אותה טמפרטורה.'],['באיזה מהתהליכים החומר מאבד חום?',['עיבוי','היתוך','אידוי','המראה'],'עיבוי, קיפאון וריבוץ קורים בקירור. האחרים דורשים חום.']],
+o:[['מוציאים גלידה מהמקפיא והיא נמסה. ציינו את התהליך, ומה קרה לחלקיקים ולמסה.','התהליך הוא היתוך, ממוצק לנוזל. החלקיקים קיבלו חום, הסידור שלהם התפרק והם התחילו להחליק זה על זה. מספר החלקיקים והמסה לא השתנו.',['היתוך','שינוי בסידור ובתנועה','המסה נשמרת']],['מדוע שינוי מצב צבירה נחשב לשינוי פיזיקלי?','כי החומר עצמו לא הופך לחומר אחר. קרח, מים ואדי מים הם אותו חומר. משתנים רק סידור החלקיקים, תנועתם והכוחות ביניהם.',['החומר נשאר אותו חומר','משתנה סידור החלקיקים']],['הסבירו את ההבדל בין אידוי לרתיחה.','אידוי קורה רק בפני הנוזל ובכל טמפרטורה. רתיחה קורית בכל הנוזל, בנקודת הרתיחה, ורואים בה בועות.',['מקום: פנים לעומת כל הנוזל','טמפרטורה']]]}};
+/* practice blocks */
+const po={};
+for(const t in PR){const el=document.createElement('details');el.className='pr';el.id='pr-'+t;const p=PR[t];
+ el.innerHTML=`<summary>תרגול ${TN[t]}: ${p.m.length} שאלות אמריקאיות ו-${p.o.length} פתוחות</summary><div class="two"><div><h3>שאלות אמריקאיות</h3>${p.m.map((q,n)=>`<div class="qq"><h4 id="p${t}${n}">${q[0]}</h4><div role="radiogroup" aria-labelledby="p${t}${n}">${shuf([0,1,2,3]).map(k=>`<label><input type="radio" name="p${t}${n}" id="p${t}${n}-${k}" data-p="${t}${n}" value="${k}">${q[1][k]}</label>`).join('')}</div><p class="ex" id="e${t}${n}" role="status"></p></div>`).join('')}</div>
+ <div><h3>שאלות פתוחות</h3>${p.o.map((q,n)=>`<div class="qq"><h4 id="o${t}${n}">${q[0]}</h4><textarea id="a${t}${n}" data-o="${t}${n}" rows="4" aria-labelledby="o${t}${n}" placeholder="כתבו כאן את התשובה"></textarea><button data-s="${t}${n}" aria-expanded="false">הצגת תשובה לדוגמה</button><div id="m${t}${n}" hidden><p class="ex">${q[1]}</p><b>בדקו שכתבתם על:</b><ul>${q[2].map(x=>`<li>${x}</li>`).join('')}</ul></div></div>`).join('')}</div></div>`;
+ $(TA[t]).querySelector('.in').append(el)}
+addEventListener('change',e=>{const id=e.target.dataset?.p;if(!id)return;const q=PR[id[0]].m[id[1]],g=e.target.value==='0',m=$('e'+id);m.innerHTML=`<b class="${g?'ok':'bad'}">${g?'נכון.':'לא נכון, נסו שוב.'}</b> ${g?q[2]:''}`});
+addEventListener('input',e=>{const id=e.target.dataset?.o;if(id){S.open[id]=e.target.value;save()}});
+addEventListener('click',e=>{const b=e.target.closest?.('[data-s]');if(!b)return;const m=$('m'+b.dataset.s);m.hidden=!m.hidden;b.setAttribute('aria-expanded',!m.hidden);b.textContent=m.hidden?'הצגת תשובה לדוגמה':'הסתרת התשובה'});
+
+/* exam: 20 per round, three rounds before anything repeats */
+const newEx=()=>{let pick=[];for(const t in QU){const all=[...B.keys()].filter(i=>B[i][0]===t);let free=all.filter(i=>!S.seen.includes(i));if(free.length<QU[t]){S.seen=S.seen.filter(i=>!all.includes(i));free=all}pick.push(...shuf(free).slice(0,QU[t]))}
+ S.seen.push(...pick);S.exam=shuf(pick).map(i=>({i,ord:shuf([0,1,2,3]),v:''}));S.done=false;S.round++;save();exam()};
+const right=x=>x.v===0;
+function exam(){$('rnd').textContent=`סבב ${S.round}`+(S.hist.length?`. ציונים קודמים: ${S.hist.slice(-6).join(', ')}`:'');
+ $('qs').innerHTML=S.exam.map((x,n)=>{const[t,q,o,e]=B[x.i],dis=S.done?'disabled':'';return`<li><h3 id="h${n}">${n+1}. ${q}</h3><div role="radiogroup" aria-labelledby="h${n}">${x.ord.map(k=>`<label><input type="radio" name="q${n}" id="q${n}-${k}" data-n="${n}" value="${k}" ${x.v===k?'checked':''} ${dis}>${o[k]}</label>`).join('')}</div>${S.done?`<p class="ex"><b class="${right(x)?'ok':'bad'}">${right(x)?'נכון.':`${x.v===''?'לא סומנה תשובה':'לא נכון'}. התשובה: ${o[0]}.`}</b> ${e}</p>`:''}</li>`}).join('');
+ $('check').hidden=S.done;const k=S.exam.filter(right).length,weak=[...new Set(S.exam.filter(x=>!right(x)).map(x=>B[x.i][0]))];
+ $('score').textContent=S.done?`ציון ${k*5}: ${k} מתוך 20 נכונות`:'';$('weak').innerHTML=S.done&&weak.length?'כדאי לחזור על: '+weak.map(t=>`<a href="#${TA[t]}">${TN[t]}</a>`).join(', '):'';prog()}
+const prog=()=>{$('prog').textContent=S.done?'':`נענו ${S.exam.filter(x=>x.v!=='').length} מתוך 20`};
+let warned=false;
+$('qs').oninput=e=>{const x=S.exam[e.target.dataset.n];if(!x||S.done)return;x.v=+e.target.value;warned=false;save();prog()};
+$('check').onclick=()=>{const m=S.exam.filter(x=>x.v==='').length;if(m&&!warned){warned=true;$('score').textContent=m===1?'נשארה שאלה אחת בלי תשובה. לחיצה נוספת תבדוק בכל זאת.':`נשארו ${m} שאלות בלי תשובה. לחיצה נוספת תבדוק בכל זאת.`;return}warned=false;S.done=true;const g=S.exam.filter(right).length*5;exam();S.hist.push(g);save();$('score').scrollIntoView({block:'center'})};
+$('fresh').onclick=()=>{warned=false;newEx();$('exam').scrollIntoView()};
+
+const hot=window.claude?.hot;
+function start(d){let o=d&&d.known?d:null;if(!o)try{o=JSON.parse(localStorage.getItem('homarim'))}catch(e){}
+ if(o&&Array.isArray(o.known))S={...S,...o};if(o&&o.v!==2){S.exam=null;S.done=false;S.v=2}for(const k in S.open)if($('a'+k))$('a'+k).value=S.open[k];
+ pile=shuf([...F.keys()].filter(i=>!S.known.includes(i)));
+ planet(2);cyl(1);conv();cs();deck(0);card();S.exam?exam():newEx();
+ const ro=new ResizeObserver(()=>{if(cv.clientWidth!==W||cv.clientHeight!==H){size();draw()}curve()});size();heatUI();draw();ro.observe(cv);ro.observe($('curve'));requestAnimationFrame(loop)}
+hot?.snapshot?.(()=>S);
+hot?.ready?hot.ready(start):start(hot?.data??{});
+}
+</script></body></html>
